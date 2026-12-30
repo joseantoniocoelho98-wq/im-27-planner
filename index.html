@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Im-27</title>
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0d0b0c"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><meta name="robots" content="noindex">
+<meta name="description" content="Planner pessoal interativo com metas, tarefas, calendário, hábitos, leitura, finanças, saúde e autocuidado.">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Im-27">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div id="app">
+<aside id="side"></aside>
+<div id="veil" data-act="closeMenu"></div>
+<div id="wrap">
+<header id="top"><button class="ib" data-act="openMenu" aria-label="Abrir menu"></button><span id="topname">Im Planner</span><span id="sync"></span></header>
+<main id="main"><p class="empty">Abrindo seu planner…</p></main>
+</div></div>
+<div id="cover" hidden></div>
+<div id="modal" hidden></div>
+<div id="toast"></div>
+<script src="core.js"></script>
+<script src="pages.js"></script>
+<script src="depts.js"></script>
+<script src="bible.js"></script>
+<script>boot()</script>
+<script>
+/* Instalável e offline: registra o service worker quando o site está
+   hospedado (https ou localhost). Aberto como arquivo, só ignora. */
+if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+  addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+}
+</script>
+</body></html>
