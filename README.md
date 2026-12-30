@@ -62,3 +62,4 @@ Depois de instalado e aberto uma vez com internet, funciona offline.
 - `manifest.json` + `icon.png` — instalação como aplicativo
 - `sw.js` — funcionamento offline (ao publicar uma versão nova dos
   arquivos, aumente o número em `CACHE` dentro dele)
+
